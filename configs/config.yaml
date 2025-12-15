@@ -1,0 +1,11 @@
+app:
+  name: linkedin-automation
+  environment: development
+
+browser:
+  # Run browser in headless mode
+  # false is recommended for demo and debugging
+  headless: false
+
+  # Artificial slowdown for browser actions (milliseconds)
+  slow_motion_ms: 300
